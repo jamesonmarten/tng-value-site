@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="300" height="360" role="img" aria-label="Placeholder headshot"><title>Placeholder headshot</title>
+<defs>
+<radialGradient id="bg" cx="38%" cy="30%" r="85%"><stop offset="0" stop-color="#6a6e8f"/><stop offset="1" stop-color="#20243f"/></radialGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4d3e4"/><stop offset=".55" stop-color="#9ea1c8"/><stop offset="1" stop-color="#6c70a3"/></linearGradient>
+<linearGradient id="suit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3060"/><stop offset="1" stop-color="#11142c"/></linearGradient>
+<linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4fb"/><stop offset="1" stop-color="#c7c9e2"/></linearGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3e6b"/><stop offset="1" stop-color="#161936"/></linearGradient>
+<radialGradient id="vig" cx="50%" cy="45%" r="70%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>
+</defs>
+<rect width="300" height="360" fill="url(#bg)"/>
+<ellipse cx="150" cy="330" rx="170" ry="60" fill="#0d1026" opacity=".35"/>
+<path d="M128 198 L172 198 L176 246 L124 246 Z" fill="url(#skin)"/>
+<path d="M22 360 C30 286 70 258 124 246 L150 300 L176 246 C230 258 270 286 278 360 Z" fill="url(#suit)"/>
+<path d="M124 246 L150 300 L176 246 L166 240 L150 262 L134 240 Z" fill="url(#shirt)"/><path d="M124 246 L112 252 L138 318 L150 300 Z" fill="#232853"/><path d="M176 246 L188 252 L162 318 L150 300 Z" fill="#1a1e42"/>
+<ellipse cx="150" cy="150" rx="47" ry="58" fill="url(#skin)"/>
+<ellipse cx="104" cy="156" rx="7" ry="12" fill="#8f92bd"/><ellipse cx="196" cy="156" rx="7" ry="12" fill="#7d80b0"/><path d="M102 150 C94 96 124 80 152 82 C186 84 206 104 199 152 C196 128 186 116 170 108 C150 118 122 118 110 128 C106 134 104 142 102 150 Z" fill="url(#hair)"/><path d="M186 120 C200 140 198 176 182 196" stroke="#ffffff" stroke-opacity=".18" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect width="300" height="360" fill="url(#vig)"/></svg>
