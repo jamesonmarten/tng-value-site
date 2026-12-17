@@ -13,7 +13,7 @@ const assets = {
   firm: ['firm.jpg', unsplash('photo-1581379925548-24517eab165d')],
   services: ['services.jpg', unsplash('photo-1675450915046-836c2860e79a')],
   clients: ['clients.jpg', unsplash('photo-1598463261350-97354fcc8df1')],
-  band: ['band.jpg', unsplash('photo-1570740448515-4fe4fff9a8dc')],
+  band: ['band.jpg', unsplash('photo-1750162725778-77577c8d3988')],
   area: ['area.jpg', unsplash('photo-1661224094420-2d84936d498e')],
   // Milwaukee lakefront at sunrise, Tom Barrett on Unsplash (free under the Unsplash License)
   milwaukee: ['milwaukee.jpg', unsplash('photo-1750162725778-77577c8d3988')],

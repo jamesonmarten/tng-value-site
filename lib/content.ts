@@ -28,6 +28,8 @@ export type Person = {
   email?: string
   phone?: string
   photoUrl?: string
+  /** Scan of the state license certificate, shown on Our People */
+  certificateUrl?: string
   bio: string[]
   qualifications?: Group[]
 }
@@ -79,10 +81,11 @@ export const people: Person[] = [
     name: 'Michael J. Tompkins',
     title: 'Partner',
     credentials: 'Wisconsin Certified General Appraiser #608',
+    certificateUrl: '/people/michael-tompkins-license.jpg',
     phone: '262-369-5400 x2',
     email: 'mike@tngvalue.com',
     bio: [
-      'Specializing in the valuation of investment and owner-user properties throughout the State of Wisconsin for the past 30 years with extensive experience appraising office, industrial, retail, hotel/motels, multi-family, medical office, car washes, mixed-use, and senior healthcare properties including nursing homes, senior apartments, independent and assisted living, and retirement communities.',
+      'Specializing in the valuation of investment and owner-user properties throughout the State of Wisconsin for more than 30 years with extensive experience appraising office, industrial, retail, hotel/motels, multi-family, medical office, car washes, mixed-use, and senior healthcare properties including nursing homes, senior apartments, independent and assisted living, and retirement communities.',
     ],
     qualifications: [
       {
@@ -123,10 +126,12 @@ export const people: Person[] = [
     name: 'Caleb E. Nicholson',
     title: 'Partner',
     credentials: 'Wisconsin Certified General Appraiser #2255',
+    photoUrl: '/people/caleb-nicholson.jpg',
+    certificateUrl: '/people/caleb-nicholson-license.jpg',
     phone: '262-369-5400 x3',
     email: 'caleb@tngvalue.com',
     bio: [
-      'A partner at The Nicholson Group LLC, a Milwaukee-based real estate valuation and consulting firm dedicated to providing reliable and well documented valuations, feasibility, market studies and other consulting services in a professional and timely manner.',
+      'A partner at The Nicholson Group LLC, a Southeast Wisconsin real estate valuation and consulting firm dedicated to providing reliable and well documented valuations, feasibility, market studies and other consulting services in a professional and timely manner.',
       'Prior to joining The Nicholson Group LLC, Caleb studied Business Administration at Winona State University. While attending Winona State University, Caleb was a member of the football team where he learned many of the values that are reflected in his work today: integrity, honesty, teamwork, humility, respect, and perseverance. He is knowledgeable about many aspects of the real estate industry, particularly property valuation. In addition, his concentrated research on properties in the Milwaukee, Madison and Fox Valley areas have afforded him a quality understanding of numerous real estate markets in Wisconsin.',
       'A member of The Nicholson Group since 2007 brings experience in commercial real estate valuation, Mr. Nicholson is an expert in all aspects of the market, including commercial land, business/industrial parks, apartment buildings, office buildings, industrial facilities and retail properties.',
     ],
@@ -167,9 +172,9 @@ export const content: Content = {
   statementText:
     'Our firm is characterized by valuation knowledge and experience, credibility, objectivity and client commitment that have earned us high levels of respect throughout the real estate community.',
   firmOverview: [
-    'The Nicholson Group is a Milwaukee-based real estate valuation firm established in 1993 and has become one of the preeminent valuation consulting firms in Wisconsin. The Nicholson Group provides real estate appraisal services to a variety of clients including financial institutions, law firms, corporations, real estate operating companies, insurance companies and governmental bodies. We provide complete support from initial consultation through providing our independent and unbiased opinions in narrative reports and if requested, expert testimony. We pride ourselves in our ability to provide quality-oriented services with high established levels of integrity, trust and client commitment. These are not just words to us but represent the cornerstones of our firm. We are proud of the real estate valuation services we provide and the manner in which we provide them.',
-    'While the appraisal industry is dominated by single-person shops and large national firms from outside the area, we thrive on the synergy created in a small firm environment that offers continual learning through challenging assignments, knowledge sharing and local market expertise. The Nicholson Group is dedicated to providing reliable, well documented appraisals, market studies, review appraisals, expert testimony and litigation support services in a personal and timely manner. Our services are provided to the highest possible standards including complying with: the Uniform Standards of Professional Appraisal Practice ("USPAP"); and, the Standards of Professional Appraisal Practice and Code of Professional Ethics of the Appraisal Institute.',
-    'We are very experienced and proficient with many types of properties including industrial, office, shopping centers, apartments and land. Appraisers within the firm have particular specialties in the valuation of hotels, golf courses, waterparks and marinas as well as being recognized for expertise with senior-oriented enterprises such as skilled nursing facilities, CBRFs, assisted living facilities and RCACs.',
+    'The Nicholson Group is a Southeast Wisconsin real estate valuation firm established in 1993 and has become one of the preeminent valuation consulting firms in Wisconsin. The Nicholson Group provides real estate appraisal services to a variety of clients including financial institutions, law firms, corporations, real estate operating companies and governmental bodies. We provide complete support from initial consultation through providing our independent and unbiased opinions in narrative reports. We pride ourselves in our ability to provide quality-oriented services with high established levels of integrity, trust and client commitment. These are not just words to us but represent the cornerstones of our firm. We are proud of the real estate valuation services we provide and the manner in which we provide them.',
+    'While the appraisal industry is dominated by single-person shops and large national firms from outside the area, we thrive on the synergy created in a small firm environment that offers continual learning through challenging assignments, knowledge sharing and local market expertise. The Nicholson Group is dedicated to providing reliable, well documented appraisals, market studies and consulting services in a personal and timely manner. Our services are provided to the highest possible standards including complying with: the Uniform Standards of Professional Appraisal Practice ("USPAP"); and, the Standards of Professional Appraisal Practice and Code of Professional Ethics of the Appraisal Institute.',
+    'We are very experienced and proficient with many types of properties including industrial, office, shopping centers, apartments and land. Appraisers within the firm have particular specialties in the valuation of hotels, golf courses and marinas as well as being recognized for expertise with senior-oriented enterprises such as skilled nursing facilities, CBRFs, assisted living facilities and RCACs.',
     'Our firm is characterized by valuation knowledge and experience, credibility, objectivity and client commitment that have earned us high levels of respect throughout the real estate community.',
   ],
   closingLine: 'Integrity matters at The Nicholson Group.',

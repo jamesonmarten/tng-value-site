@@ -159,8 +159,8 @@ export function LeadForm({ fallbackTo, phone }: { fallbackTo: string; phone: str
           </p>
         )}
         <label className="wide">
-          Message
-          <textarea name="message" rows={3} maxLength={2000} placeholder="Property type, what the appraisal is for, timing…" />
+          What are you looking for?
+          <textarea name="message" rows={4} maxLength={2000} placeholder="Tell us about the property and what you need, and we'll give you a call." />
         </label>
         {/* Trap field: hidden from people, bots fill it in */}
         <label className="hp" aria-hidden="true">
