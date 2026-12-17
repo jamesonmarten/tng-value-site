@@ -147,6 +147,9 @@ export function Footer({ s, people }: { s: Settings; people: Person[] }) {
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/terms">Terms of Use</Link>
             <span>Commercial real estate appraisal in Wisconsin</span>
+            <a className="site-credit" href="https://devcabin.tech" target="_blank" rel="noopener">
+              Site by Dev Cabin Technologies
+            </a>
           </span>
         </div>
       </div>
