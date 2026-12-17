@@ -9,7 +9,10 @@ export type SiteSettings = Settings & { logoWhiteUrl?: string }
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.tngvalue.com').replace(/\/$/, '')
 
-const client = sanityEnabled ? createClient({ projectId, dataset, apiVersion, useCdn: true }) : null
+// Server-only reads use the token, so the dataset can stay private: the website leads stored
+// in the same dataset are never readable through Sanity's public API.
+const token = process.env.SANITY_API_WRITE_TOKEN || undefined
+const client = sanityEnabled ? createClient({ projectId, dataset, apiVersion, useCdn: true, token }) : null
 
 const REVALIDATE = 60
 
