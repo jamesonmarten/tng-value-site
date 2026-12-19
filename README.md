@@ -14,3 +14,11 @@ The Nicholson Group website
 5. Redeploy. The first build copies the site's current text, people, headshots and license
    certificates into Sanity (`scripts/seed-sanity.mjs`, runs once, never overwrites edits).
 6. Invite Caleb as an **Editor** under Members. He edits at `/studio`; changes show in about a minute.
+
+## Google Analytics and Search Console (optional, live site only)
+
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` = the GA4 measurement ID (G-...). Loads only when
+  `NEXT_PUBLIC_SITE_LIVE=1`, never on previews or `/studio`. The privacy page switches to
+  Google Analytics wording automatically when it's set.
+- `NEXT_PUBLIC_GSC_VERIFICATION` = the `content` value of Search Console's "HTML tag" method,
+  or skip it and verify the domain with a DNS TXT record instead. Submit `/sitemap.xml` after.

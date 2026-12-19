@@ -15,6 +15,8 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: 'The Nicholson Group', locale: 'en_US' },
   twitter: { card: 'summary_large_image' },
   formatDetection: { telephone: false },
+  // Google Search Console "HTML tag" verification: set NEXT_PUBLIC_GSC_VERIFICATION to the content value.
+  ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION ? { verification: { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } } : {}),
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

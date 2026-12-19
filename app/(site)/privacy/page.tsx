@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PageHead } from '@/components/Chrome'
 import { getSettings } from '@/lib/data'
+import { gaId } from '@/components/Analytics'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
@@ -37,7 +38,14 @@ export default async function Privacy() {
             <h2>Information collected automatically</h2>
             <ul>
               <li>Our hosting provider records standard server logs (such as IP address, browser type, pages requested and the time of the request) to keep the site secure and running.</li>
-              <li>We may use privacy-friendly analytics that count visits and pages viewed without advertising cookies.</li>
+              {gaId ? (
+                <li>
+                  We use Google Analytics to count visits and see which pages are useful. It sets cookies in your browser and does not store your full IP
+                  address. You can block it with your browser&apos;s cookie settings or Google&apos;s opt-out add-on.
+                </li>
+              ) : (
+                <li>We may use privacy-friendly analytics that count visits and pages viewed without advertising cookies.</li>
+              )}
               <li>Our contact form uses a spam-protection service (Cloudflare Turnstile) that may process technical signals from your browser to tell people from bots.</li>
             </ul>
 

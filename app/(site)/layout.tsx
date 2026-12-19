@@ -5,6 +5,7 @@ import '../enhance.css'
 import { Cta, Footer, Header, tel } from '@/components/Chrome'
 import { Assistant } from '@/components/Assistant'
 import { Motion } from '@/components/Motion'
+import { Analytics } from '@/components/Analytics'
 import { getAssets, getContent, getPeople, getSettings, siteUrl } from '@/lib/data'
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
@@ -66,6 +67,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       </nav>
       {assets.assistantEnabled && <Assistant greeting={assets.assistantGreeting} />}
       <Motion />
+      <Analytics />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   )
