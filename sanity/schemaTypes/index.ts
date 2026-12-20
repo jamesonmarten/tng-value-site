@@ -113,7 +113,6 @@ export const person = defineType({
     defineField({ name: 'phone', type: 'string', description: 'Include the extension, for example 262-369-5400 x2' }),
     defineField({ name: 'email', type: 'string' }),
     defineField({ name: 'photo', title: 'Headshot', type: 'image', options: { hotspot: true }, description: 'Portrait photo, about 4:5 (for example 800 x 1000 px). Replaces the placeholder on Our People.' }),
-    defineField({ name: 'certificate', title: 'License certificate', type: 'image', description: 'Scan of the state license certificate, shown under the bio on Our People.' }),
     paragraphs('bio', 'Bio'),
     groupList('qualifications', 'Professional qualifications'),
     defineField({ name: 'order', title: 'Display order', type: 'number', initialValue: 1 }),

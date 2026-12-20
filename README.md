@@ -11,8 +11,7 @@ The Nicholson Group website
 4. In Vercel (project `tng-value`, Settings, Environment Variables, all environments):
    - `NEXT_PUBLIC_SANITY_PROJECT_ID` = the project ID
    - `SANITY_API_WRITE_TOKEN` = the Editor token (mark Sensitive)
-5. Redeploy. The first build copies the site's current text, people, headshots and license
-   certificates into Sanity (`scripts/seed-sanity.mjs`, runs once, never overwrites edits).
+5. Redeploy. The first build copies the site's current text, people and headshots into Sanity (`scripts/seed-sanity.mjs`, runs once, never overwrites edits).
 6. Invite Caleb as an **Editor** under Members. He edits at `/studio`; changes show in about a minute.
 
 ## Google Analytics and Search Console (optional, live site only)

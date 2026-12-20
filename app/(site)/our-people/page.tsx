@@ -44,14 +44,6 @@ export default async function OurPeople() {
                     {p.email && <a href={`mailto:${p.email}`}>{p.email}</a>}
                   </p>
                   <Paras items={p.bio} />
-                  {p.certificateUrl && (
-                    <figure className="license">
-                      <a href={p.certificateUrl} target="_blank" rel="noopener">
-                        <img src={p.certificateUrl} alt={`State of Wisconsin appraiser license certificate for ${p.name}`} loading="lazy" width={480} height={360} />
-                      </a>
-                      <figcaption>{p.credentials || 'Wisconsin license certificate'}</figcaption>
-                    </figure>
-                  )}
                   {p.qualifications && p.qualifications.length > 0 && (
                     <details className="quals">
                       <summary>Professional qualifications</summary>

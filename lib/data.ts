@@ -75,7 +75,7 @@ export async function getContent(): Promise<Content> {
 
 export async function getPeople(): Promise<Person[]> {
   const docs = await query<Person[]>(
-    `*[_type == "person"] | order(order asc){name, title, credentials, email, phone, bio, qualifications[]{label, items}, "photoUrl": photo.asset->url, "certificateUrl": certificate.asset->url}`,
+    `*[_type == "person"] | order(order asc){name, title, credentials, email, phone, bio, qualifications[]{label, items}, "photoUrl": photo.asset->url}`,
   )
   return docs && docs.length > 0 ? docs : fallbackPeople
 }

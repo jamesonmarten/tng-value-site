@@ -1,7 +1,7 @@
 // Runs before every build (npm "prebuild"), after fetch-media. When the Sanity editor is
 // connected (NEXT_PUBLIC_SANITY_PROJECT_ID + SANITY_API_WRITE_TOKEN are set in Vercel), it
 // copies the site's built-in content (lib/content.ts) into Sanity ONE time, so the editor
-// opens with today's text, people, headshots and certificates already filled in.
+// opens with today's text, people and headshots already filled in.
 // It never overwrites anything: it only creates documents that don't exist yet, and once it
 // has run it leaves a private marker (drafts never see it) and skips forever after, so a
 // person Caleb deletes stays deleted. It can never fail the build.
@@ -72,13 +72,11 @@ async function main() {
   const existingPeople = await client.fetch('count(*[_type == "person"])')
   if (existingPeople === 0) {
     for (const [i, p] of people.entries()) {
-      const { photoUrl, certificateUrl, qualifications, ...rest } = p
+      const { photoUrl, qualifications, ...rest } = p
       const slug = p.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
       const doc = { _id: `person-${slug}`, _type: 'person', ...rest, qualifications: groups(qualifications), order: i + 1 }
       const photo = await uploadImage(client, photoUrl)
-      const certificate = await uploadImage(client, certificateUrl)
       if (photo) doc.photo = photo
-      if (certificate) doc.certificate = certificate
       tx.createIfNotExists(doc)
     }
   }

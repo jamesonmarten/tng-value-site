@@ -28,8 +28,6 @@ export type Person = {
   email?: string
   phone?: string
   photoUrl?: string
-  /** Scan of the state license certificate, shown on Our People */
-  certificateUrl?: string
   bio: string[]
   qualifications?: Group[]
 }
@@ -81,7 +79,6 @@ export const people: Person[] = [
     name: 'Michael J. Tompkins',
     title: 'Partner',
     credentials: 'Wisconsin Certified General Appraiser #608',
-    certificateUrl: '/people/michael-tompkins-license.jpg',
     phone: '262-369-5400 x2',
     email: 'mike@tngvalue.com',
     bio: [
@@ -127,7 +124,6 @@ export const people: Person[] = [
     title: 'Partner',
     credentials: 'Wisconsin Certified General Appraiser #2255',
     photoUrl: '/people/caleb-nicholson.jpg',
-    certificateUrl: '/people/caleb-nicholson-license.jpg',
     phone: '262-369-5400 x3',
     email: 'caleb@tngvalue.com',
     bio: [
