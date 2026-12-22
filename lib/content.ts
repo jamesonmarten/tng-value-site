@@ -155,9 +155,9 @@ export const people: Person[] = [
 ]
 
 export const content: Content = {
-  heroHeadline: 'Independent commercial real estate appraisals for Wisconsin lenders and owners.',
+  heroHeadline: 'Independent commercial real estate appraisals across Wisconsin.',
   heroSubhead:
-    'Since 1993, The Nicholson Group has delivered well-supported, USPAP-compliant valuations for financial institutions, attorneys, investors, and property owners across the state.',
+    'Since 1993, The Nicholson Group has provided USPAP-compliant real estate appraisal services to financial institutions, law firms, corporations, real estate operating companies and governmental bodies.',
   welcome: [
     "Welcome to The Nicholson Group's website. These pages provide a brief introduction of who we are, what we do and why we do it.",
   ],
@@ -282,7 +282,7 @@ export const content: Content = {
     { label: 'Land', items: ['Commercial', 'Industrial', 'Business/industrial parks', 'Land leases'] },
   ],
   areaIntro: [
-    'We serve the entire State of Wisconsin. Our primary territory is Metro Milwaukee, Metro Madison, and the Fox Valley, and we regularly take assignments statewide.',
+    'We serve the entire State of Wisconsin. Our primary territory is Metro Milwaukee, Metro Madison, and the Fox Valley, with assignments statewide.',
   ],
   regions: [
     {

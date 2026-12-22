@@ -102,8 +102,8 @@ export function Footer({ s, people }: { s: Settings; people: Person[] }) {
               </span>
             </div>
             <p>
-              Commercial real estate valuation and consulting. Independent, USPAP-compliant appraisals for lenders,
-              attorneys, investors, and property owners across Wisconsin since 1993.
+              Commercial real estate valuation and consulting. Independent, USPAP-compliant appraisals for financial
+              institutions, law firms, corporations and governmental bodies across Wisconsin since 1993.
             </p>
           </div>
           <div>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: '%s | The Nicholson Group',
   },
   description:
-    'Independent commercial real estate appraisal and valuation consulting for lenders, attorneys, investors, and property owners across Wisconsin since 1993.',
+    'Independent commercial real estate appraisal and valuation consulting for financial institutions, law firms, corporations, real estate operating companies and governmental bodies across Wisconsin since 1993.',
   applicationName: 'The Nicholson Group',
   keywords: ['commercial real estate appraisal', 'commercial appraiser Wisconsin', 'Milwaukee commercial appraisal', 'Madison commercial appraisal', 'Fox Valley appraisal', 'property tax appeal appraisal', 'estate appraisal Wisconsin', 'valuation consulting'],
   alternates: { canonical: '/' },

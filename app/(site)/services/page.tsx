@@ -42,10 +42,10 @@ export default async function Services() {
           <div className="card rule" data-reveal="up">
             <h3>Who we work with</h3>
             <ul className="ticks">
-              <li>Banks, credit unions, and AMCs ordering appraisals for loan underwriting</li>
-              <li>Attorneys and the clients they represent</li>
-              <li>Investors and property owners</li>
-              <li>Corporations, estates, and public agencies</li>
+              <li>Financial institutions</li>
+              <li>Law firms</li>
+              <li>Corporations and real estate operating companies</li>
+              <li>Governmental bodies</li>
             </ul>
             <p style={{ marginTop: 18 }}>
               We appraise commercial real estate only. See our <Link href="/clients-experience">client listing</Link>.
